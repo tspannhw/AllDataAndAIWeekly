@@ -12,7 +12,9 @@ https://github.com/tspannhw/FLiPStackWeekly
 
 ### List 
 
-* 262:  
+* 263:  https://github.com/tspannhw/AllDataAndAIWeekly/blob/main/2026/263-21Dec2026.md
+  
+* 262:  https://github.com/tspannhw/AllDataAndAIWeekly/blob/main/2026/262-14Dec2026.md.  https://medium.com/@tspann/all-data-and-ai-weekly-262-14-december-2026-466fa08d81ed.  https://www.linkedin.com/pulse/all-data-ai-weekly-262-14-december-2026-tim-spann-slbye. https://dev.to/timothy_spann_a41a639e47c/all-data-and-ai-weekly-262-14-december-2026-3ce4. https://flank.substack.com/p/all-data-and-ai-weekly-262-14-december?r=23guc&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true
 
 * 261 : https://medium.com/@tspann/all-data-and-ai-weekly-261-07-december-2026-b45ec3d2f2d8.  https://github.com/tspannhw/AllDataAndAIWeekly/blob/main/2026/261-07Dec2026.md.  https://www.linkedin.com/pulse/all-data-ai-weekly-261-07-december-2026-tim-spann-fkcce
 
